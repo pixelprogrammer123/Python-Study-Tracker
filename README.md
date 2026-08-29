@@ -100,10 +100,8 @@ The project uses Python's built-in libraries, so no external packages are requir
 3. Run the Python file:
 
 ```bash
-python main.py
+main.py
 ```
-
-> Replace `main.py` with the actual name of your Python file if it is different.
 
 The Study Tracker window should open automatically.
 
