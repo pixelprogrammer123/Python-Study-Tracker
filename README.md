@@ -172,12 +172,12 @@ Deletes the local `Study_Tracker.db` database file.
 Possible improvements for future versions include:
 
 * Improve the visual design of the interface
-* Add confirmation dialogs before deleting records
+* Confirmation dialogs before deleting records
 * Allow users to select records directly from the table instead of entering IDs
-* Add sorting and filtering options
-* Add statistics showing study progress
+* Sorting and filtering options
+* Statistics showing study progress
 * Prevent duplicate records
-* Add stronger input validation
+* Stronger input validation
 
 ## Author
 
@@ -189,6 +189,3 @@ Created as a personal Python project to practice:
 * CRUD operations
 * User input validation
 * Application design
-
-```
-```
