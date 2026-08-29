@@ -93,15 +93,15 @@ The project uses Python's built-in libraries, so no external packages are requir
 
 ### Running the Application
 
-1. Clone or download this repository.
+1. Down the python file
+   ```bash
+   main.py ```
 
-2. Open a terminal in the project directory.
+2. Open the python file in an IDE.
 
-3. Run the Python file:
+3. Run the python file:
 
-```bash
-main.py
-```
+
 
 The Study Tracker window should open automatically.
 
