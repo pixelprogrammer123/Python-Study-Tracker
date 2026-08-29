@@ -169,32 +169,15 @@ Deletes the local `Study_Tracker.db` database file.
 
 > **Warning:** Deleting the database permanently removes the stored study data.
 
-## Project Structure
-
-A basic project setup can look like this:
-
-```text
-Study-Tracker/
-│
-├── main.py
-├── README.md
-└── Study_Tracker.db
-```
-
-The `Study_Tracker.db` file is created automatically when the database is initialized.
-
 ## Future Improvements
 
 Possible improvements for future versions include:
 
-* Add a calendar-based interface
-* Add reminders for upcoming tests
 * Improve the visual design of the interface
 * Add confirmation dialogs before deleting records
 * Allow users to select records directly from the table instead of entering IDs
 * Add sorting and filtering options
 * Add statistics showing study progress
-* Separate the database, GUI, and application logic into different modules
 * Prevent duplicate records
 * Add stronger input validation
 
